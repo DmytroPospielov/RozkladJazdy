@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Rozkład jazdy/Rozkład jazdy.vcxproj" Id="7e992766-84a0-4549-8551-0c8561353182" />
+</Solution>
